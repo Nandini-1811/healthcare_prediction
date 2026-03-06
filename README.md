@@ -126,4 +126,4 @@ streamlit run app.py
 ## 👩‍💻 Author
 
 Nandini Goel
-B.Tech Student | Aspiring Data Scientist
+B.Tech Computer Science Student
